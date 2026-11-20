@@ -15,3 +15,4 @@ DOMAIN-SUFFIX,r.stripe.com
 DOMAIN-SUFFIX,us.sentry.io
 DOMAIN-SUFFIX,siftscience.com
 DOMAIN-SUFFIX,fcmtoken.googleapis.com
+IP-CIDR,34.8.0.0/16,no-resolve

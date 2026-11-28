@@ -1,9 +1,12 @@
+# Grok
 DOMAIN-SUFFIX,grok.com
+# Gemini
 DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,waa-pa.clients6.google.com
 DOMAIN-SUFFIX,jnn-pa.googleapis.com
+# Claude
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.com
@@ -36,12 +39,14 @@ DOMAIN-SUFFIX,antspace.dev
 DOMAIN-SUFFIX,chatbotclaude.com
 DOMAIN-SUFFIX,claudepages.dev
 DOMAIN-SUFFIX,claudestudio.com
+# 人机验证 / KYC身份验证 / 埋点统计
 DOMAIN-SUFFIX,hcaptcha.com
 DOMAIN-SUFFIX,challenges.cloudflare.com
 DOMAIN-SUFFIX,withpersona.com
 DOMAIN-SUFFIX,yoti.com
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,usefathom.com
+# Claude IP-CIDR
 IP-CIDR,34.8.0.0/16,no-resolve
 IP-CIDR,160.79.104.0/21,no-resolve
 IP-CIDR,153.61.208.0/20,no-resolve
